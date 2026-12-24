@@ -6773,13 +6773,13 @@ def handle_callback(call):
             "━━━━━━━━━━━━━━━━━━━━\n"
             "👨‍💻 <b>MAIN DEVELOPER</b>\n"
             "━━━━━━━━━━━━━━━━━━━━\n\n"
-            "🆔 <b>Name:</b> Ariyan Ahamed Ari\n"
+            "🆔 <b>Name:</b> Arman_Arafat\n"
             "👤 <b>Username:</b> @Arman_Arafat\n\n"
             "━━━━━━━━━━━━━━━━━━━━\n\n"
             "📣 <b>Channel:</b> @Ariyan_Earning_Shop\n"
             "🌐 <b>Facebook:</b> <a href='https://www.facebook.com/valobashi.puttul'>Click Here</a>\n\n"
             "━━━━━━━━━━━━━━━━━━━━\n"
-            "✨ <i>This bot is developed & maintained by Ariyan Ahamed Ari</i>\n"
+            "✨ <i>This bot is developed & maintained by Arman_Arafat Ari</i>\n"
             "━━━━━━━━━━━━━━━━━━━━"
         )
         kb = {"inline_keyboard": [
